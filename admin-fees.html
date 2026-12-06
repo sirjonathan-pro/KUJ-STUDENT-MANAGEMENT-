@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Finance | Kampala University</title>
+    <link rel="stylesheet" href="stylez.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">
+        <h2>KAMPALA UNIVERSITY</h2>
+        <p>Jinja Campus | Finance Administration</p>
+    </div>
+
+    <nav>
+           <a href="indx.html">HOME</a>
+        <a href="admin.html">Admin Dashboard</a>
+        <a href="admin-fees.html">Finance</a>
+        <button id="adminLogoutBtn" class="logout-btn">
+            Logout
+        </button>
+    </nav>
+</header>
+
+<section class="admin-section">
+  
+
+    <div class="admin-heading">
+        <h1>Fees Management</h1>
+        <p>Manage student tuition and verified payments.</p>
+    </div>
+
+    <div class="admin-stats">
+
+        <div class="stat-card">
+            <h3>Total Fees Charged</h3>
+            <h2 id="totalCharged">UGX 0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Payments Received</h3>
+            <h2 id="totalReceived">UGX 0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Outstanding Balances</h3>
+            <h2 id="totalOutstanding">UGX 0</h2>
+        </div>
+
+    </div>
+
+    <div class="payment-section">
+
+        <h2>Set Student Tuition Fees</h2>
+
+        <form id="setFeesForm">
+
+            <label>Registration Number</label>
+            <input type="text" id="adminRegNumber"
+            placeholder="Enter registration number" required>
+
+            <label>Total Tuition Fees (UGX)</label>
+            <input type="number" id="adminTotalFees"
+            min="1" placeholder="Enter total fees" required>
+
+            <button type="submit" class="register-btn">
+                Save Tuition Fees
+            </button>
+
+        </form>
+
+    </div>
+
+    <div class="payment-section">
+
+        <h2>Record Verified Payment</h2>
+
+        <form id="recordPaymentForm">
+
+            <label>Registration Number</label>
+            <input type="text" id="paymentRegNumber"
+            placeholder="Enter registration number" required>
+
+            <label>Payment Amount (UGX)</label>
+            <input type="number" id="adminPaymentAmount"
+            min="1" placeholder="Enter amount" required>
+
+            <label>Payment Method</label>
+            <select id="adminPaymentMethod" required>
+                <option value="">Select method</option>
+                <option value="MTN Mobile Money">MTN Mobile Money</option>
+                <option value="Airtel Money">Airtel Money</option>
+            </select>
+
+            <label>Transaction Reference</label>
+            <input type="text" id="transactionReference"
+            placeholder="Enter verified transaction reference"
+            required>
+
+            <button type="submit" class="register-btn">
+                Record Verified Payment
+            </button>
+
+            <p id="financeMessage"></p>
+
+        </form>
+
+    </div>
+  <button class="print-btn" onclick="window.print()">
+    Print Financial Report
+  </button>
+
+    <div class="student-management">
+
+        <h2>Student Financial Records</h2>
+
+        <input type="search" id="financeSearch"
+        placeholder="Search registration number...">
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Reg Number</th>
+                        <th>Total Fees</th>
+                        <th>Amount Paid</th>
+                        <th>Balance</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="financeTable">
+                    <tr>
+                        <td colspan="5">
+                            Loading financial records...
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Kampala University - Jinja Campus</p>
+    <p>Student Finance Management</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>

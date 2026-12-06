@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Fees | Kampala University</title>
+    <link rel="stylesheet" href="stylez.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">
+        <h2>KAMPALA UNIVERSITY</h2>
+        <p>Jinja Campus</p>
+    </div>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="fees.html">My Fees</a>
+        <button id="logoutBtn" class="logout-btn">Logout</button>
+    </nav>
+</header>
+
+<section class="fees-section">
+
+    <div class="fees-heading">
+        <h1>Student Fees Management</h1>
+        <p>View your tuition fees and payment information.</p>
+    </div>
+<button class="print-btn" onclick="window.print()">
+    Print Fees Statement
+</button>
+    <div class="fees-summary">
+
+        <div class="fee-card">
+            <h3>Total Fees</h3>
+            <h2 id="totalFees">UGX 0</h2>
+        </div>
+
+        <div class="fee-card">
+            <h3>Amount Paid</h3>
+            <h2 id="amountPaid">UGX 0</h2>
+        </div>
+
+        <div class="fee-card">
+            <h3>Outstanding Balance</h3>
+            <h2 id="balance">UGX 0</h2>
+        </div>
+
+    </div>
+
+    <div class="payment-section">
+
+        <h2>Make a Fee Payment</h2>
+
+        <form id="paymentForm">
+
+            <label>Registration Number</label>
+            <input type="text" id="feeRegNumber"
+            placeholder="Your registration number" required>
+
+            <label>Payment Amount (UGX)</label>
+            <input type="number" id="paymentAmount"
+            placeholder="Enter amount" min="1" required>
+
+            <label>Select Payment Method</label>
+
+            <select id="paymentMethod" required>
+                <option value="">Choose payment method</option>
+                <option value="MTN Mobile Money">MTN Mobile Money</option>
+                <option value="Airtel Money">Airtel Money</option>
+            </select>
+
+            <label>Mobile Money Number</label>
+            <input type="tel" id="mobileNumber"
+            placeholder="Enter mobile money number" required>
+
+            <button type="submit" class="register-btn">
+                Proceed to Payment
+            </button>
+
+            <p id="paymentMessage"></p>
+
+        </form>
+
+        <p class="payment-notice">
+            Payments will be processed through an approved
+            payment provider when live integration is authorized.
+            Never enter your Mobile Money PIN on this website.
+        </p>
+
+    </div>
+
+    <div class="payment-history">
+
+        <h2>Payment History</h2>
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Transaction Reference</th>
+                        <th>Payment Method</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody id="paymentHistory">
+                    <tr>
+                        <td colspan="5">
+                            No payment records available.
+                        </td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Kampala University - Jinja Campus</p>
+    <p>Student Management System</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>

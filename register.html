@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration | Kampala University</title>
+    <link rel="stylesheet" href="stylez.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">
+        <h2>KAMPALA UNIVERSITY</h2>
+        <p>Jinja Campus</p>
+    </div>
+
+    <nav>
+        <a href="indx.html">Home</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<section class="registration-section">
+    <div class="registration-container">
+
+        <h1>Student Registration</h1>
+
+        <p class="form-description">
+            Create your Kampala University student account.
+        </p>
+
+        <form id="registrationForm">
+
+            <label>Full Name</label>
+            <input type="text" id="fullName"
+            placeholder="Enter your full name" required>
+
+            <label>Registration Number</label>
+            <input type="text" id="regNumber"
+            placeholder="Enter registration number" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email"
+            placeholder="Enter email address" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone"
+            placeholder="Enter phone number" required>
+
+            <label>Faculty</label>
+            <select id="faculty" required>
+                <option value="">Select Faculty</option>
+                <option value="Science and Technology">Science and Technology</option>
+                <option value="Business and Management">Business and Management</option>
+                <option value="Education">Education</option>
+                <option value="Social Sciences">Social Sciences</option>
+                <option value="Higher Education Certificate">Higher Education Certificate</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Course</label>
+            <input type="text" id="course"
+            placeholder="Enter your course" required>
+
+            <label>Password</label>
+            <input type="password" id="password"
+            placeholder="Create password" minlength="6" required>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword"
+            placeholder="Confirm password" minlength="6" required>
+
+            <button type="submit" class="register-btn">
+                Create Account
+            </button>
+
+            <p id="registrationMessage"></p>
+
+        </form>
+
+        <p class="login-link">
+            Already registered?
+            <a href="login.html">Login here</a>
+        </p>
+
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Kampala University - Jinja Campus</p>
+    <p>Student Management System</p>
+</footer>
+
+<script type="module" src="register.js"></script>
+
+</body>
+</html>

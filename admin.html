@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Kampala University</title>
+    <link rel="stylesheet" href="stylez.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">
+        <h2>KAMPALA UNIVERSITY</h2>
+        <p>Jinja Campus | Administration</p>
+    </div>
+
+    <nav>
+        <a href="indx.html">Home</a>
+        <button id="adminLogoutBtn" class="logout-btn">
+            Logout
+        </button>
+    </nav>
+</header>
+
+<section class="admin-section">
+
+    <div class="admin-heading">
+        <h1>Admin Dashboard</h1>
+        <p>Manage student registration records.</p>
+    </div>
+
+    <div class="admin-stats">
+
+        <div class="stat-card">
+            <h3>Total Students</h3>
+            <h2 id="totalStudents">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <h3>Registered Today</h3>
+            <h2 id="todayStudents">0</h2>
+        </div>
+
+    </div>
+
+    <div class="student-management">
+
+        <h2>Registered Students</h2>
+
+        <input
+            type="search"
+            id="studentSearch"
+            placeholder="Search by name or registration number..."
+        >
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Full Name</th>
+                        <th>Reg Number</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentsTable">
+                    <tr>
+                        <td colspan="5">Loading students...</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p id="adminMessage"></p>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Kampala University - Jinja Campus</p>
+    <p>Student Management System</p>
+</footer>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
