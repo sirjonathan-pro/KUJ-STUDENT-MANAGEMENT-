@@ -118,9 +118,15 @@ registrationForm.addEventListener("submit", async function(event) {
             window.location.href = "dashboard.html";
         }, 2000);
 
-    } catch (error) {
+    } 
+    catch (error) {
+    console.error("REGISTRATION ERROR:", error);
 
-        console.error("Registration error:", error);
+    showMessage(
+        message,
+        error.code + ": " + error.message
+    );
+    }
 
         // Remove the newly created login account if
         // saving the student profile failed.
