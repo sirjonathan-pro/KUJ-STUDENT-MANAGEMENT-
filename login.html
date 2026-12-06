@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Login | Kampala University</title>
+    <title>Login | Kampala University</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -26,10 +26,10 @@
 
     <div class="login-container">
 
-        <h1>Student Login</h1>
+        <h1>Login</h1>
 
         <p class="form-description">
-            Login to access your student portal.
+            Login to access this system.
         </p>
 
         <form id="loginForm">
@@ -72,7 +72,18 @@
     <p>Student Management System</p>
 </footer>
 
-<script type="module" src="script.js"></script>
+<script type="module">
+import("./script.js?test=1")
+.then(() => {
+    document.getElementById("loginMessage").textContent =
+        "Login system loaded successfully.";
+})
+.catch(error => {
+    document.getElementById("loginMessage").textContent =
+        "JAVASCRIPT ERROR: " + error.message;
+    console.error(error);
+});
+</script>
 
 </body>
 </html>
