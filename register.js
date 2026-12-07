@@ -119,14 +119,12 @@ registrationForm.addEventListener("submit", async function(event) {
         }, 2000);
 
     } 
-    catch (error) {
+    } catch (error) {
     console.error("REGISTRATION ERROR:", error);
 
-    showMessage(
-        message,
-        error.code + ": " + error.message
-    );
-    }
+    registrationMessage.textContent =
+        error.code + ": " + error.message;
+}
 
         // Remove the newly created login account if
         // saving the student profile failed.
