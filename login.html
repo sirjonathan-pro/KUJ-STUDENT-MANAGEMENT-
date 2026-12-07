@@ -72,18 +72,7 @@
     <p>Student Management System</p>
 </footer>
 
-<script type="module">
-import("./script.js?test=1")
-.then(() => {
-    document.getElementById("loginMessage").textContent =
-        "Login system loaded successfully.";
-})
-.catch(error => {
-    document.getElementById("loginMessage").textContent =
-        "JAVASCRIPT ERROR: " + error.message;
-    console.error(error);
-});
-</script>
+<script type="module" src="script.js"></script>
 
 </body>
 </html>
